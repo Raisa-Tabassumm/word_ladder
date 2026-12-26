@@ -7,16 +7,16 @@ Transform one word into another, one letter at a time!
 Word Ladder is a daily word transformation platform where users find a path between two words by changing exactly one letter per move. Every intermediate word must be valid.
 ## Table of Contents
 
-1. [Project Overview](#project-overview)
-2. [Target Audience](#target-audience)
-3. [Tech Stack](#tech-stack)
-4. [Key Features](#key-features)
-5. [Authentication](#authentication)
-6. [CRUD Operations](#crud-operations)
-7. [API Endpoints](#api-endpoints)
-8. [UI Design](#ui-design)
-9. [Project Milestones](#project-milestones)
-10. [Team Members](#team-members)
+1. [Project Overview](#1-project-overview)
+2. [Target Audience](#2-target-audience)
+3. [Tech Stack](#3-tech-stack)
+4. [Key Features](#4-key-features)
+5. [Authentication](#5-authentication)
+6. [CRUD Operations](#6-crud-operations)
+7. [API Endpoints](#7-api-endpoints)
+8. [UI Design](#8-ui-design)
+9. [Project Milestones](#9-project-milestones)
+10. [Team Members](#10-team-members)
 ## 1. Project Overview
 
 Word Ladder is a daily word transformation platform where users connect a starting word to a target word by changing exactly one letter at a time. Each intermediate word must be valid.
@@ -99,12 +99,11 @@ The user interface is designed to provide a clean and engaging word puzzle exper
 
 ## 10. Team Members
 
-| Roll No. | Name | Role |
-|---|---|---|
-| 00724105101052 | Jayed Raihan | Team Leader |
-| 00724105101073 | Mithila Hasan | Frontend Developer |
-| 00724105101092 | Raisa Tabassum | Backend Developer |
-
+| Roll No. | Name | Email | Role |
+|---|---|---|---|
+| 00724105101052 | Jayed Raihan | jayed.cse.00724105101052@aust.edu | Team Leader |
+| 00724105101073 | Mithila Hasan | mithilatithy567@gmail.com | Frontend Developer |
+| 00724105101092 | Raisa Tabassum | raisaone96@gmail.com | Backend Developer |
 
 
 
